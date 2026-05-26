@@ -1,4 +1,4 @@
-# kobo-utilities
+# kobo-utilities 📚
 Some utilities for the kobo eReader.
 
 ## change_user.py
